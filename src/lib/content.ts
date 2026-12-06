@@ -88,6 +88,29 @@ export type Service = {
 export const services: Service[] = [
   {
     number: "01",
+    slug: "eficiencia-energetica",
+    image: "/images/1804.webp",
+    imageAlt: "Medidor e painel de monitoramento de consumo de energia elétrica",
+    title: "Eficiência Energética",
+    shortDescription:
+      "Auditoria de faturas, recuperação de valores cobrados indevidamente pelas concessionárias e migração para o Mercado Livre de Energia.",
+            intro:
+      "Sua empresa pode estar perdendo dinheiro com erros na conta de energia, mas tudo bem: nós resolvemos e recuperamos tudo, a custo zero. Os valores cobrados indevidamente são devolvidos em dobro, de forma administrativa, e ainda ajudamos você a economizar até 40% migrando para o Mercado Livre de Energia.",
+    includes: [
+      "Análise de faturas com inteligência artificial e business intelligence",
+      "Identificação de erros de cobrança e infrações das concessionárias",
+      "Recuperação administrativa de valores, com devolução em dobro (Resolução ANEEL)",
+      "Estudo de viabilidade para migração ao Mercado Livre de Energia",
+      "Acompanhamento de todo o processo de migração, sem custo ou compromisso inicial",
+    ],
+    idealFor: [
+      "Empresas que suspeitam de cobranças indevidas nas contas de energia",
+      "Consumidores de alta tensão (Grupo A) que querem migrar para o Mercado Livre de Energia",
+      "Negócios que buscam reduzir custos com energia sem investimento inicial",
+    ],
+  },
+  {
+    number: "02",
     slug: "engenharia-eletrica",
     image: "/images/electricity.webp",
     imageAlt: "Torres de transmissão de energia elétrica contra o céu",
@@ -110,9 +133,9 @@ export const services: Service[] = [
     ],
   },
   {
-    number: "02",
+    number: "03",
     slug: "seguranca-do-trabalho",
-    image: "/images/transformer.webp",
+    image: "/images/1124.webp",
     imageAlt: "Transformador de alta tensão em subestação de energia",
     title: "Segurança do Trabalho",
     shortDescription:
@@ -133,7 +156,7 @@ export const services: Service[] = [
     ],
   },
   {
-    number: "03",
+    number: "04",
     slug: "energia-solar",
     image: "/images/solar-panels.webp",
     imageAlt: "Painéis solares instalados em cobertura, com skyline urbano ao fundo",
@@ -156,9 +179,9 @@ export const services: Service[] = [
     ],
   },
   {
-    number: "04",
+    number: "05",
     slug: "seguranca-eletronica",
-    image: "/images/eletronic-security.webp",
+    image: "/images/3772.webp",
     imageAlt: "Câmeras de CFTV e equipamentos de segurança eletrônica sobre planta baixa",
     title: "Segurança Eletrônica",
     shortDescription:
@@ -179,9 +202,9 @@ export const services: Service[] = [
     ],
   },
   {
-    number: "05",
+    number: "06",
     slug: "manutencao-e-disponibilidade",
-    image: "/images/transformer.webp",
+    image: "/images/1929.webp",
     imageAlt: "Transformador de alta tensão em subestação de energia",
     title: "Manutenção e Disponibilidade",
     shortDescription:
@@ -202,9 +225,9 @@ export const services: Service[] = [
     ],
   },
   {
-    number: "06",
+    number: "07",
     slug: "redes-e-cabeamento-estruturado",
-    image: "/images/eletronic-security.webp",
+    image: "/images/6354.webp",
     imageAlt: "Cabeamento de rede e equipamentos sobre planta baixa de projeto",
     title: "Redes e Cabeamento Estruturado",
     shortDescription:
@@ -224,6 +247,7 @@ export const services: Service[] = [
       "Condomínios que buscam infraestrutura de internet organizada",
     ],
   },
+  
 ];
 
 export const getServiceBySlug = (slug: string) =>
