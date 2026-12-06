@@ -10,6 +10,7 @@ import { ChecklistItem } from "@/components/molecules/ChecklistItem";
 import { ServiceLinkCard } from "@/components/molecules/ServiceLinkCard";
 import type { ServiceDetailBodyProps } from "./ServiceDetailBody.types";
 import { useServiceTitleReveal } from "./ServiceDetailBody.animations";
+import { Accordion } from "@/components/molecules/Accordion";
 
 export function ServiceDetailBody({ service }: ServiceDetailBodyProps) {
   const related = services.filter((s) => s.slug !== service.slug).slice(0, 3);
@@ -46,6 +47,16 @@ export function ServiceDetailBody({ service }: ServiceDetailBodyProps) {
           </div>
         </div>
       </section>
+
+      {service.teste ? (
+        <section className="section-pad bg-graphite-900/60">
+          <div className="container-edge">
+            {Object.entries(service.teste).map(([key, value]) => (
+                <Accordion answersList key={key} question={key} answer={value} />
+              ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="section-pad bg-graphite-900/60">
         <div className="container-edge grid grid-cols-1 gap-12 lg:grid-cols-2">

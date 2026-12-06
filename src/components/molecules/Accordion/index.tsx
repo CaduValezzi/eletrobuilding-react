@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import type { FaqItemProps } from "./FaqItem.types";
+import type { AccordionProps } from "./Accordion.types";
+import { ChecklistItem } from "../ChecklistItem";
 
-export function FaqItem({ question, answer }: FaqItemProps) {
+export function Accordion({ question, answer, answersList }: AccordionProps) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -27,11 +28,22 @@ export function FaqItem({ question, answer }: FaqItemProps) {
         </span>
       </button>
       <div
-        className={`grid overflow-hidden transition-all duration-300 ease-out ${
+        className={`grid transition-all duration-300 ease-out ${
           open ? "grid-rows-[1fr] pb-6 opacity-100" : "grid-rows-[0fr] opacity-0"
         }`}
       >
-        <p className="min-h-0 max-w-2xl text-sm leading-relaxed text-muted">{answer}</p>
+        <div className="min-h-0 overflow-hidden">
+          {answersList ? (
+            <ul>
+              {Array.isArray(answer) &&
+                answer.map((item) => (
+                  <ChecklistItem key={item}>{item}</ChecklistItem>
+                ))}
+            </ul>
+          ) : (
+            <p className="text-sm leading-relaxed text-muted">{answer}</p>
+          )}
+        </div>
       </div>
     </div>
   );

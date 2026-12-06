@@ -83,6 +83,7 @@ export type Service = {
   idealFor: string[];
   image: string;
   imageAlt: string;
+  teste?: object;
 };
 
 export const services: Service[] = [
@@ -108,6 +109,13 @@ export const services: Service[] = [
       "Consumidores de alta tensão (Grupo A) que querem migrar para o Mercado Livre de Energia",
       "Negócios que buscam reduzir custos com energia sem investimento inicial",
     ],
+    teste: { 
+      "RESOLVEMOS e RECUPERAMOS TUDO á CUSTO ZERO": 
+      ["VOCÊ SABIA QUE PODEM EXISTIR IRREGULARIDADES NOS PROCESSOS  DE COBRANÇAS DE CONCESSIONÁRIAS DE ENERGIA, ACARRETANDO EM MUITOS ERROS NO VALOR PAGO PELA SUA EMPRESA?", "VOCÊ SABIA QUE TAMBÉM PODEM EXISTIR TRANSGRESSÕES COMETIDAS PELAS CONCESSIONÁRIAS DE ENERGIAQUE TEM QUE SER DEVOLVIDOS EM DOBRO, ALÉM DE ERROS NOS VALORES ACARRETANDO EM COBRANÇAS A MAISE INDEVIDAS PARA SUA EMPRESA?","ATUAMOS JUNTOS COM PARCEIROS FORTES NO SEGMENTO DE TECNOLOGIA, ESPECIALIZADOS EM REDUZIR GASTOS E INCREMENTAR RECEITAS A CUSTO ZERO.", "ATRAVÉS DO NOSSO ESTUDO, AS CONCESSIONÁRIAS TERÃO PROVAS CABAIS DAS INFRAÇÕES COMETIDASE DOS ERROS NA COBRANÇA, SENDO ENTÃO, OBRIGADAS A DEVOLVER EM DOBRO O INVESTIMENTO (Resolução ANEEL), ISSO DE FORMA ADMINISTRATIVA, NÃO HAVENDO NECESSIDADE DE JUDICIALIZAÇÃO"], 
+      "ANALISAMOS E RECUPERAMOS CENTENAS DE POSSIBILIDADES": ["TODAS ANALISADAS POR PLATAFORMA DE INTELIGÊNCIA ARTIFICIAL E BUSINESS INTELLIGENCE, ALÉM DISSO, AO ANALISARMOS A SITUAÇÃO, A RECUPERAÇÃO É FEITA DE FORMA ADMINISTRATIVA E PACÍFICA."], 
+      "DOCUMENTAÇÃO NECESSÁRIA": ["UMA CONTA DE ENERGIA ELÉTRICA E SENHA DE ACESSO","CONTRATO COM A AUTORIZAÇÃO PARA REPRESENTAR A EMPRESA NA CONCESSIONÁRIA"],
+      "MÉDIA PARA RECUPERAÇÃO DE VALORES": ["VALORES: EQUIVALENTE A 6 MESES E 2 ANOS DE CONTAS DE ENERGIA","PRAZO PREVISTO: EM MÉDIA DE 6 MESES A 1 ANO"],
+    },
   },
   {
     number: "02",
@@ -247,7 +255,11 @@ export const services: Service[] = [
       "Condomínios que buscam infraestrutura de internet organizada",
     ],
   },
-  
+  // {
+  //   question: "Quais tipos de projeto a Eletro Building atende?",
+  //   answer:
+  //     "Atendemos instalações elétricas industriais, comerciais e residenciais — de uma planta fabril a uma reforma residencial —, incluindo energia solar e segurança eletrônica.",
+  // },
 ];
 
 export const getServiceBySlug = (slug: string) =>

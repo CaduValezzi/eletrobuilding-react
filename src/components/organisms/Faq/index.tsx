@@ -1,7 +1,7 @@
 import { faq } from "@/lib/content";
 import { Eyebrow } from "@/components/atoms/Eyebrow";
 import { SectionHeading } from "@/components/atoms/SectionHeading";
-import { FaqItem } from "@/components/molecules/FaqItem";
+import { Accordion } from "@/components/molecules/Accordion";
 import { Button } from "@/components/atoms/Button";
 
 export function Faq() {
@@ -21,7 +21,7 @@ export function Faq() {
 
         <div className="border-t border-line">
           {faq.map((item) => (
-            <FaqItem key={item.question} {...item} />
+            <Accordion key={item.question} question={item.question} answer={item.answer} />
           ))}
         </div>
       </div>
