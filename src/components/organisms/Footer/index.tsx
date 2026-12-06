@@ -1,16 +1,26 @@
+"use client";
+
 import Image from "next/image";
 import { footerNav, nav, siteConfig } from "@/lib/content";
 import { FooterColumn } from "@/components/molecules/FooterColumn";
 import { Button } from "@/components/atoms/Button";
+import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 
 export function Footer() {
+  const { resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
+  const src = mounted && resolvedTheme === "dark" ? "/images/logo_light.webp" : "/images/logo.webp";
+
   return (
     <footer className="border-t border-line bg-graphite-900">
       <div className="container-edge section-pad">
         <div className="flex flex-col justify-between gap-10 border-b border-line pb-14 lg:flex-row lg:items-end">
           <div>
             <Image
-              src="/images/logo.webp"
+              src={src}
               alt="Eletro Building"
               width={72}
               height={43}

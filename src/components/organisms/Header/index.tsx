@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { nav, siteConfig } from "@/lib/content";
@@ -10,8 +10,15 @@ import { ThemeToggle } from "@/components/atoms/ThemeToggle";
 import { MenuToggle } from "@/components/atoms/MenuToggle";
 import { useMobileMenu } from "./Header.hooks";
 import { useMobileMenuTimeline } from "./Header.animations";
+import { useTheme } from "next-themes";
 
 export function Header() {
+  const { resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
+  const src = mounted && resolvedTheme === "dark" ? "/images/logo_light.webp" : "/images/logo.webp";
+
   const { isOpen, toggle, close } = useMobileMenu();
   const panelRef = useRef<HTMLDivElement>(null);
   const linkRefs = useRef<(HTMLElement | null)[]>([]);
@@ -24,7 +31,7 @@ export function Header() {
         <div className="container-edge flex h-20 items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-3">
             <Image
-              src="/images/logo.webp"
+              src={src}
               alt="Eletro Building"
               width={40}
               height={24}
