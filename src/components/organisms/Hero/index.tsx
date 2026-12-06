@@ -1,13 +1,20 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { hero } from "@/lib/content";
 import { Button } from "@/components/atoms/Button";
 import { VoltTrace } from "@/components/atoms/VoltTrace";
 import { useHeroTimeline } from "./Hero.animations";
+import { useTheme } from "next-themes";
 
 export function Hero() {
+  const { resolvedTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
+  const src = mounted && resolvedTheme === "dark" ? "/images/sunset-electricit.webp" : "/images/electricity.webp";
+
   const eyebrowRef = useRef<HTMLSpanElement>(null);
   const lineRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const paragraphRef = useRef<HTMLParagraphElement>(null);
@@ -19,14 +26,14 @@ export function Hero() {
     <section id="top" className="relative overflow-hidden bg-graphite-950">
       <div className="relative min-h-[640px] w-full md:min-h-[760px] h-screen">
         <Image
-          src="/images/electricity.webp"
+          src={src}
           alt="Torres de transmissão de energia elétrica contra o céu"
           fill
           priority
           className="object-cover"
         />
         {/* Dark scrim for text legibility on the left/top of the photo */}
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/55 to-ink/10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/10 to-ink/10" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
         {/* Fade the photo into the page's white background at the bottom seam */}
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-graphite-950 md:h-40" />
