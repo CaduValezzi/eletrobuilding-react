@@ -131,8 +131,18 @@ export const services: Service[] = [
     },
     tabs3: { 
       Title: "ENERGIA SOLAR",
-      "Como funciona o Mercado Livre de Energia?": 
-      ["TODO CONSUMIDOR CONECTADO EM ALTA TENSÃO (GRUPO A) PODE FAZER PARTE DESSE MERCADO"], 
+    "Como funciona a energia solar?": [
+      "Os painéis fotovoltaicos captam a luz do sol e a transformam em corrente contínua (CC).",
+      "O inversor converte essa corrente em corrente alternada (CA), a mesma usada nas instalações elétricas da empresa.",
+      "A energia gerada abastece diretamente as cargas do local, reduzindo o quanto você compra da concessionária.",
+      "É uma fonte limpa e renovável, com vida útil dos painéis superior a 25 anos e baixa necessidade de manutenção.",
+    ],
+    "Qual sistema é o ideal para a sua empresa?": [
+      "On-grid: conectado à rede, sem baterias. É o mais comum e o de menor custo.",
+      "Off-grid: independente da rede, com baterias. Para locais sem acesso à energia da concessionária.",
+      "Híbrido: conectado à rede e com baterias. Une economia na fatura e segurança em caso de queda de energia.",
+      "A escolha depende do local, do perfil de consumo e da necessidade de autonomia. Fazemos o estudo com base na sua fatura.",
+    ],
     },
   },
   {
