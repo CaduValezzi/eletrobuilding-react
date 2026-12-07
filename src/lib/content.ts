@@ -6,7 +6,7 @@ export const siteConfig = {
   phone: "+55 (11) 1149914110",
   phoneHref: "https://wa.me/551149914110",
   whatsapp: "https://wa.me/551149914110",
-  address: "Santo André — SP, Brasil",
+  address: "Santo André - SP - Brasil",
 };
 
 export const nav = [
@@ -22,14 +22,9 @@ export const nav = [
 // ---------------------------------------------------------------------------
 
 export const hero = {
-  eyebrow: "Engenharia Elétrica — Industrial, Comercial & Residencial",
-  titleLines: ["Energia que", "não pode falhar."],
-  description:
-    "A Eletro Building projeta, instala e mantém instalações elétricas, sistemas de segurança e energia solar para quem não pode conviver com risco ou parada não planejada.",
+  eyebrow: "",
   primaryCta: { label: "Solicitar orçamento", href: "/contato" },
   secondaryCta: { label: "Ver serviços", href: "/servicos" },
-  stripText:
-    "A Eletro Building é a parceira técnica de indústrias, comércios e residências quando a instalação elétrica precisa estar certa.",
 };
 
 export const aboutTeaser = {
@@ -45,13 +40,13 @@ export const aboutTeaser = {
     },
     {
       label: "Normas",
-      title: "Conformidade regulamentar",
-      body: "Projetos e laudos alinhados às NRs, normas ABNT e exigências das concessionárias de energia.",
+      title: "Sempre em Conformidade",
+      body: "Projetos, Instalações e Laudos sempre alinhados às Normas Técnicas, Regulamentadoras vigentes, e exigências das concessionárias de energia.",
     },
     {
       label: "Intelbras",
-      title: "Revenda autorizada",
-      body: "Fornecimento e instalação de linhas completas de segurança eletrônica e redes com garantia de fábrica.",
+      title: "Revenda Autorizada",
+      body: "Fornecimento, Instalação e Manutenção de toda a linha de equipamentos disponíveis com garantia de fábrica.",
     },
   ],
   metric: {
@@ -63,9 +58,9 @@ export const aboutTeaser = {
 
 export const ctaBanner = {
   eyebrow: "Pronto para começar?",
-  title: "Fale com um engenheiro antes de contratar qualquer serviço elétrico",
+  title: "Fale conosco antes de contratar qualquer serviço em eletricidade",
   description:
-    "Envie o escopo do seu projeto e receba uma resposta técnica qualificada — sem compromisso.",
+    "Clique no botão ao lado, preencha seus dados e entraremos em contato o mais breve possível",
   cta: { label: "Solicitar orçamento", href: "/contato" },
 };
 
@@ -154,18 +149,20 @@ export const services: Service[] = [
     shortDescription:
       "Projetos, laudos técnicos e execução de instalações de baixa e média tensão para indústria, comércio e residências.",
     intro:
-      "Cuidamos de todo o ciclo de uma instalação elétrica: do dimensionamento de cargas ao projeto executivo, passando pela instalação em campo e pelos testes finais. Cada projeto é desenvolvido por engenheiro responsável e documentado com ART.",
+      "Projetamos, Instalamos e Mantemos suas instalações elétricas, sempre em atendimento as Normas Técnicas e Regulamentadoras vigentes.",
     includes: [
-      "Projeto elétrico de baixa e média tensão",
-      "Dimensionamento de cargas e quadros de distribuição",
-      "Memorial descritivo e orçamento detalhado",
-      "Execução da instalação por equipe própria",
-      "Testes, comissionamento e laudo final com ART",
+      "Projeto elétrico de baixa, média e alta tensão",
+      "Instalação e Manutenção",
+      "Adequação NR10",
+      "Testes e Comissionamento",
+      "Laudo de Instalações Elétricas",
+      "Laudo de SPDA (Para Raio)",
+      
     ],
     idealFor: [
-      "Indústrias que precisam ampliar ou regularizar a instalação elétrica",
+      "Indústrias que precisam ampliar ou regularizar a suas instalações",
       "Comércios em fase de reforma ou abertura de nova unidade",
-      "Residências que precisam de projeto elétrico completo",
+      "Residências que precisam de serviço e/ou projeto elétrico",
     ],
   },
   {
@@ -177,19 +174,19 @@ export const services: Service[] = [
     shortDescription:
       "Laudos NR-10, adequação de instalações e procedimentos para eliminar riscos elétricos nas rotinas de operação.",
     intro:
-      "Riscos elétricos não avisam antes de acontecer. Avaliamos suas instalações e procedimentos à luz da NR-10 e da NR-35, apontando não conformidades e implementando as correções necessárias para proteger as pessoas e a operação.",
+      "Acidentes elétricos não avisam antes de acontecer. Analisamos suas instalações e procedimentos, apontando não conformidades, planejamos ações corretivas necessárias para proteger as pessoas em atendimento a NR10.",
     includes: [
-      "Laudo de conformidade NR-10",
-      "Prontuário de instalações elétricas (PIE)",
-      "Sinalização e adequação de painéis e quadros",
-      "Procedimentos de trabalho seguro e bloqueio/etiquetagem (LOTO)",
-      "Treinamento de equipes para trabalho com eletricidade",
+      "Laudo de Conformidade NR10",
+      "Implantação de Prontuário de instalações elétricas (PIE)",
+      "Implantação de PCEP - Programa de Controle de Energias Perigosas",
+      "Implantação de DDS - Diálogo Diário de Segurança",
+      "Treinamento NR10, Básico e Reciclagem",
     ],
     idealFor: [
-      "Indústrias e comércios em processo de auditoria ou fiscalização",
-      "Empresas que precisam regularizar o prontuário elétrico",
-      "Times de manutenção que operam próximo a painéis energizados",
-    ],
+      "Empresas que desejam implantar e/ou melhorar sua gestão em Segurança do Trabalho",
+      "Profissionais que prestam serviço em eletricidade",
+      "Profissionais que atuam em proximidades energizadas como, zeladores, pedreiros, pintores, etc",
+      ],
   },
   {
     number: "04",
@@ -200,34 +197,34 @@ export const services: Service[] = [
     shortDescription:
       "Dimensionamento, instalação e homologação de sistemas fotovoltaicos on-grid para redução da conta de energia.",
     intro:
-      "Projetamos sistemas fotovoltaicos on-grid dimensionados para o seu consumo real, cuidando de todo o processo — do projeto à homologação junto à concessionária — para que a economia comece a aparecer o quanto antes.",
+      'Projetamos seu Sistema de Geração Energia Solar conforme sua necessidade, nossa garantia de funcionamento é de 30 anos, trazendo uma economia de até 95 % na sua conta de energia, nossa modalidade de implantação é "Turn Key", ou seja, o cliente não se preocupa com o processo, pois, projetamos, homologamos, entregamos os equipamentos, instalamos e fazemos manutenção',
     includes: [
-      "Estudo de viabilidade e dimensionamento do sistema",
-      "Projeto elétrico para homologação junto à concessionária",
-      "Instalação de painéis, inversores e estrutura de fixação",
-      "Comissionamento e testes de geração",
-      "Acompanhamento da homologação e conexão à rede",
-    ],
+      "Projeto",
+      "Homologação",
+      "Entregamos os equipamentos direto da fábrica pra voce",
+      "Instalação e Manutenção",
+          ],
     idealFor: [
       "Indústrias e comércios com alto consumo de energia",
-      "Condomínios que buscam redução de custo nas áreas comuns",
-      "Residências que querem reduzir a conta de luz a médio prazo",
+      "Condomínios que buscam redução de custo em áreas comuns",
+      "Residências que querem praticamente zerar sua conta de energia",
     ],
     tabs1: {
       Title: "SISTEMA ON-GRID",
       "Como funciona o sistema on-grid?": [
-        "O sistema é composto por painéis fotovoltaicos e inversor, conectado à rede da concessionária. Não usa baterias.",
-        "Durante o dia, a energia gerada abastece a empresa em tempo real.",
+        "O sistema é composto por painéis fotovoltaicos e inversor conectado à rede da concessionária. Esse sistema Não utiliza baterias.",
+        "Durante o dia, a energia gerada abastece o consumidor em tempo real.",
         "Quando a geração é maior que o consumo, o excedente é injetado na rede e vira créditos de energia, pelo sistema de compensação.",
-        "À noite ou em dias de baixa geração, a empresa consome da rede e usa os créditos acumulados para abater a fatura.",
+        "À noite ou em dias de baixa geração, o consumidor complementa sua necessidade com a rede da concessionária.",
+        "Na média, os créditos acumulados serão maiores do que o consumo.",
       ],
       "Vantagens e limitações": [
         "Menor custo de instalação e manutenção entre os três modelos, e o de retorno mais rápido.",
-        "Reduz de forma significativa a fatura, mas não zera: continua a cobrança da disponibilidade da rede e de demanda contratada, quando houver.",
+        "Reduz de forma significativa a fatura, até 95 %",
         "Por segurança, o inversor desliga em caso de queda de energia da rede. Sem rede, não há geração.",
       ],
       "Indicado para": [
-        "Empresas, comércios, indústrias e residências com fornecimento estável da concessionária.",
+        "Consumidores com fornecimento de energia estável da concessionária.",
         "Quem quer reduzir a conta de energia com o menor investimento inicial.",
       ],
     },
@@ -240,30 +237,33 @@ export const services: Service[] = [
       ],
       "Vantagens e limitações": [
         "Autonomia total, sem depender da concessionária nem pagar tarifa de energia.",
-        "Exige dimensionamento preciso: se o consumo passar do que o sistema gera e armazena, falta energia.",
-        "O custo é maior por causa das baterias, que têm vida útil menor que a dos painéis e precisam ser repostas ao longo do tempo.",
+        "Exige dimensionamento preciso, se o consumo passar do que o sistema armazenou, faltará energia.",
+        "O custo é maior devido as baterias, que têm vida útil menor, e precisam ser repostas bem antes dos demais equipamentos.",
       ],
       "Indicado para": [
-        "Propriedades rurais, fazendas, sítios e locais remotos sem acesso à rede elétrica.",
-        "Operações onde levar a rede até o local custa mais do que instalar um sistema próprio.",
+        "Propriedades rurais, fazendas, sítios, etc, e locais remotos sem acesso à rede elétrica.",
+        "Operações onde levar a rede até o local, custa mais do que instalar um sistema próprio.",
       ],
     },
     tabs3: {
       Title: "SISTEMA HÍBRIDO",
       "Como funciona o sistema híbrido?": [
         "O sistema combina painéis, inversor híbrido e baterias, conectado à rede da concessionária.",
-        "A energia solar abastece a empresa em primeiro lugar, o excedente carrega as baterias e, com elas cheias, pode ser injetado na rede.",
+        "A energia solar abastece o consumidor em primeiro lugar, o excedente carrega as baterias e, com elas cheias, pode ser injetado na rede.",
         "Se a rede cair, as baterias assumem automaticamente as cargas prioritárias, mantendo a operação funcionando.",
         "Também permite usar a energia armazenada nos horários de tarifa mais cara, reduzindo o custo da fatura.",
+        "O sistema é totalmente configurável, podendo inclusive conectar moto gerador, e escolher a energia que abastecerá o consumidor em emergência.",
       ],
       "Vantagens e limitações": [
         "Une economia na fatura e segurança de fornecimento, com a flexibilidade de usar a rede quando necessário.",
         "Tem custo inicial maior que o on-grid, por causa do inversor híbrido e das baterias.",
         "As baterias exigem espaço adequado e reposição ao fim da vida útil.",
+        "Com a evolução das baterias, esse sistema ficará cada dia mais viável.",
       ],
       "Indicado para": [
-        "Indústrias, hospitais, data centers e comércios que não podem parar por falta de energia.",
-        "Empresas em regiões com quedas frequentes de energia ou com tarifas de ponta elevadas.",
+        "Indústrias, hospitais, clínicas, data centers, comércios, condomínios, residencias, etc, que não podem ou não querem ficar sem energia.",
+        "Consumidores em regiões com quedas frequentes de energia ou com tarifas de ponta elevadas.",
+        "Substituição / redundância dos sistemas de emergência atuais, como no breaks e moto geradores",
       ],
     },
     videos: [
@@ -280,13 +280,13 @@ export const services: Service[] = [
     shortDescription:
       "CFTV, alarmes, controle de acesso e automação predial, com revenda autorizada Intelbras.",
     intro:
-      "Como revenda autorizada Intelbras, fornecemos e instalamos sistemas completos de segurança eletrônica — câmeras, alarmes, controle de acesso e automação — com equipamento original e garantia de fábrica.",
+      "Como revenda autorizada Intelbras, fornecemos e instalamos sistemas completos de segurança eletrônica, como câmeras, alarmes, controle de acesso e automação, com equipamentos originais fornecidos e garantidos diretamente da fábrica.",
     includes: [
       "Projeto e instalação de CFTV (câmeras IP e analógicas)",
       "Alarmes com monitoramento e sensores perimetrais",
       "Controle de acesso (biometria, cartão e facial)",
       "Automação de portões, iluminação e ambientes",
-      "Equipamentos Intelbras originais, com garantia de fábrica",
+      "Equipamentos Intelbras originais com garantia de fábrica",
     ],
     idealFor: [
       "Indústrias e comércios que precisam de monitoramento contínuo",
@@ -296,51 +296,26 @@ export const services: Service[] = [
   },
   {
     number: "06",
-    slug: "manutencao-e-disponibilidade",
+    slug: "Contrato de Manutenção",
     image: "/images/1929.webp",
     imageAlt: "Transformador de alta tensão em subestação de energia",
-    title: "Manutenção e Disponibilidade",
+    title: "Contrato de Manutenção",
     shortDescription:
-      "Planos de manutenção preventiva e corretiva para manter a instalação operando sem interrupções não planejadas.",
+      "Planos de manutenção preventiva e corretiva para manter as instalações operando sem interrupções.",
     intro:
-      "Uma instalação elétrica bem projetada ainda precisa de manutenção para continuar segura. Estruturamos planos preventivos sob medida e atendemos chamados corretivos com agilidade, reduzindo o risco de parada não planejada.",
+      "Uma instalação elétrica mesmo que bem projetada ainda precisa de manutenção para continuar segura. Elaboramos planos de manutenção preventiva e atendimento a chamados emergenciais com agilidade, reduzindo o risco de parada.",
     includes: [
-      "Plano de manutenção preventiva periódica",
-      "Termografia e inspeção de pontos quentes em painéis",
+      "Planos de manutenção preventiva periódica",
       "Atendimento corretivo emergencial",
-      "Relatórios técnicos de cada intervenção",
-      "Histórico de manutenção da instalação",
+      "Relatórios técnicos periódicos",
+    
     ],
     idealFor: [
       "Indústrias com operação contínua e baixa tolerância a paradas",
       "Comércios que dependem de disponibilidade elétrica constante",
-      "Condomínios e residências com instalações mais antigas",
-    ],
+      "Condomínios e residencias que querem manter suas instalações sempre adequadas",    ],
   },
-  {
-    number: "07",
-    slug: "redes-e-cabeamento-estruturado",
-    image: "/images/6354.webp",
-    imageAlt: "Cabeamento de rede e equipamentos sobre planta baixa de projeto",
-    title: "Redes e Cabeamento Estruturado",
-    shortDescription:
-      "Estruturação de redes de dados, cabeamento estruturado e integração de sistemas prediais.",
-    intro:
-      "Projetamos e instalamos a infraestrutura de rede que sustenta a operação digital da sua empresa — do cabeamento estruturado ao rack de telecomunicações — com organização e certificação dos pontos instalados.",
-    includes: [
-      "Projeto de cabeamento estruturado (cat5e, cat6, fibra óptica)",
-      "Organização e identificação de racks e patch panels",
-      "Certificação dos pontos de rede instalados",
-      "Integração com sistemas de segurança eletrônica e automação",
-      "Wi-Fi corporativo e distribuição de rede interna",
-    ],
-    idealFor: [
-      "Empresas em fase de mudança ou expansão de escritório",
-      "Indústrias que precisam integrar rede, CFTV e automação",
-      "Condomínios que buscam infraestrutura de internet organizada",
-    ],
-  },
-  // {
+    // {
   //   question: "Quais tipos de projeto a Eletro Building atende?",
   //   answer:
   //     "Atendemos instalações elétricas industriais, comerciais e residenciais — de uma planta fabril a uma reforma residencial —, incluindo energia solar e segurança eletrônica.",

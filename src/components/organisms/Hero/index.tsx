@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type RefObject } from "react";
 import Image from "next/image";
 import { hero } from "@/lib/content";
 import { Button } from "@/components/atoms/Button";
@@ -18,9 +18,11 @@ export function Hero() {
   const eyebrowRef = useRef<HTMLSpanElement>(null);
   const lineRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const paragraphRef = useRef<HTMLParagraphElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
+  const titleRef = useRef<HTMLHeadingElement>(null);
   const ctaRef = useRef<HTMLDivElement>(null);
 
-  useHeroTimeline({ eyebrowRef, lineRefs, paragraphRef, ctaRef });
+  useHeroTimeline({ eyebrowRef, titleRef, lineRefs, paragraphRef, listRef, ctaRef });
 
   return (
     <section id="top" className="relative overflow-hidden bg-graphite-950">
@@ -40,34 +42,37 @@ export function Hero() {
 
         <div className="container-edge relative flex min-h-[640px] flex-col justify-center pb-20 pt-40 md:min-h-[760px] md:pb-28 md:pt-48">
           <div>
-            <span
+            {hero.eyebrow ? (
+              <span
               ref={eyebrowRef}
               className="mb-6 block font-mono text-xs uppercase tracking-[0.28em] text-volt"
             >
               {hero.eyebrow}
-            </span>
+            </span>) : null}
 
-            <h1 className="max-w-4xl font-display text-6xl font-semibold uppercase leading-[0.95] tracking-tight text-white md:text-8xl">
-              {hero.titleLines.map((line, i) => (
-                <span key={line} className="block overflow-hidden">
-                  <span
-                    ref={(el) => {
-                      lineRefs.current[i] = el;
-                    }}
-                    className="block"
-                  >
-                    {line}
-                  </span>
-                </span>
-              ))}
+            <h1 
+            ref={titleRef}
+            className="max-w-4xl font-display text-6xl font-semibold uppercase leading-[0.95] tracking-tight text-white md:text-8xl">
+              EFICIÊNCIA ENERGÉTICA
             </h1>
 
-            <p
-              ref={paragraphRef}
-              className="mt-8 max-w-xl text-base leading-relaxed text-white/80 md:text-lg"
-            >
-              {hero.description}
-            </p>
+            
+              
+              <p
+                ref={paragraphRef}
+                className="mt-8 max-w-xl text-base leading-relaxed md:text-lg"
+              >
+                A ELETRO BUILDING ATUA FORTEMENTE NO SETOR DE ENERGIA ELÉTRICA, TRAZENDO SOLUÇÕES TAIS COMO:
+              </p>
+              <ul 
+              ref={listRef}
+              className="max-w-xl list-inside list-disc text-base leading-relaxed md:text-lg">
+                <li className="text-volt">RECUPERAÇÃO DE VALORES EM CONTAS DE ENERGIA ELÉTRICA</li>
+                <li className="text-volt">MIGRAÇÃO PARA O MERCADO LIVRE DE ENERGIA</li>
+                <li className="text-volt">GERAÇÃO DE ENERGIA SOLAR</li>
+              </ul>
+            
+            
 
             <div ref={ctaRef} className="mt-10 flex flex-wrap gap-4">
               <Button href={hero.primaryCta.href}>{hero.primaryCta.label}</Button>
@@ -86,7 +91,7 @@ export function Hero() {
       <div className="container-edge">
         <div className="hairline border-t-0 border-x-0 border-b py-6">
           <p className="font-mono text-xs uppercase tracking-[0.1em] text-muted md:text-sm text-center">
-            {hero.stripText}
+            FAZEMOS UM DIAGNÓSTICO COMPLETO NAS SUAS INSTALAÇÕES, MOSTRANDO O POTENCIAL DE ECONOMIA, E MELHOR, <strong>A CUSTO ZERO</strong>
           </p>
         </div>
       </div>

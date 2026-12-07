@@ -77,3 +77,8 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+strong {
+  font-weight: 500;
+  color: rgb(var(--c-volt-dim));
+}
