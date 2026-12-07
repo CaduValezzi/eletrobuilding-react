@@ -79,11 +79,17 @@ export type Service = {
   title: string;
   shortDescription: string;
   intro: string;
-  includes: string[];
-  idealFor: string[];
+  includes?: string[];
+  idealFor?: string[];
   image: string;
   imageAlt: string;
-  teste?: object;
+  tabsTitle1?: string;
+  tabsTitle2?: string;
+  tabsTitle3?: string;
+  tabs1?: object;
+  tabs2?: object;
+  tabs3?: object;
+  videos?: string[];
 };
 
 export const services: Service[] = [
@@ -109,12 +115,24 @@ export const services: Service[] = [
       "Consumidores de alta tensão (Grupo A) que querem migrar para o Mercado Livre de Energia",
       "Negócios que buscam reduzir custos com energia sem investimento inicial",
     ],
-    teste: { 
+    tabs1: { 
+      Title: "RECUPERAÇÃO DE VALORES",
       "RESOLVEMOS e RECUPERAMOS TUDO á CUSTO ZERO": 
       ["VOCÊ SABIA QUE PODEM EXISTIR IRREGULARIDADES NOS PROCESSOS  DE COBRANÇAS DE CONCESSIONÁRIAS DE ENERGIA, ACARRETANDO EM MUITOS ERROS NO VALOR PAGO PELA SUA EMPRESA?", "VOCÊ SABIA QUE TAMBÉM PODEM EXISTIR TRANSGRESSÕES COMETIDAS PELAS CONCESSIONÁRIAS DE ENERGIAQUE TEM QUE SER DEVOLVIDOS EM DOBRO, ALÉM DE ERROS NOS VALORES ACARRETANDO EM COBRANÇAS A MAISE INDEVIDAS PARA SUA EMPRESA?","ATUAMOS JUNTOS COM PARCEIROS FORTES NO SEGMENTO DE TECNOLOGIA, ESPECIALIZADOS EM REDUZIR GASTOS E INCREMENTAR RECEITAS A CUSTO ZERO.", "ATRAVÉS DO NOSSO ESTUDO, AS CONCESSIONÁRIAS TERÃO PROVAS CABAIS DAS INFRAÇÕES COMETIDASE DOS ERROS NA COBRANÇA, SENDO ENTÃO, OBRIGADAS A DEVOLVER EM DOBRO O INVESTIMENTO (Resolução ANEEL), ISSO DE FORMA ADMINISTRATIVA, NÃO HAVENDO NECESSIDADE DE JUDICIALIZAÇÃO"], 
       "ANALISAMOS E RECUPERAMOS CENTENAS DE POSSIBILIDADES": ["TODAS ANALISADAS POR PLATAFORMA DE INTELIGÊNCIA ARTIFICIAL E BUSINESS INTELLIGENCE, ALÉM DISSO, AO ANALISARMOS A SITUAÇÃO, A RECUPERAÇÃO É FEITA DE FORMA ADMINISTRATIVA E PACÍFICA."], 
       "DOCUMENTAÇÃO NECESSÁRIA": ["UMA CONTA DE ENERGIA ELÉTRICA E SENHA DE ACESSO","CONTRATO COM A AUTORIZAÇÃO PARA REPRESENTAR A EMPRESA NA CONCESSIONÁRIA"],
       "MÉDIA PARA RECUPERAÇÃO DE VALORES": ["VALORES: EQUIVALENTE A 6 MESES E 2 ANOS DE CONTAS DE ENERGIA","PRAZO PREVISTO: EM MÉDIA DE 6 MESES A 1 ANO"],
+    },
+    tabs2: { 
+      Title: "MERCADO LIVRE DE ENERGIA",
+      "Como funciona o Mercado Livre de Energia?": 
+      ["TODO CONSUMIDOR CONECTADO EM ALTA TENSÃO (GRUPO A) PODE FAZER PARTE DESSE MERCADO", "O Mercado Livre de Energia é um ambiente de livre negociação de energia elétrica como preço,indexador, quantidade contratada, período de suprimento, condições de pagamento, entre outras, além disso, o consumidor contrata energia de fontes limpas e renováveis de quem ele quiser.","ECONOMIZE ATÉ 40 % NA SUA FATURA COM ESSA MODALIDADE"], 
+      "QUER SER UM CONSUMIDOR DO MERCADO LIVRE DE ENERGIA?": ["Ajudamos você durante todo o processo de migração, de maneira simples e descomplicada.", "Envie sua fatura de energia e faremos estudo de viabilidade com nossa equipe especializada.", "E o melhor, sem custo ou compromisso algum para a sua empresa."], 
+    },
+    tabs3: { 
+      Title: "ENERGIA SOLAR",
+      "Como funciona o Mercado Livre de Energia?": 
+      ["TODO CONSUMIDOR CONECTADO EM ALTA TENSÃO (GRUPO A) PODE FAZER PARTE DESSE MERCADO"], 
     },
   },
   {
@@ -185,6 +203,63 @@ export const services: Service[] = [
       "Condomínios que buscam redução de custo nas áreas comuns",
       "Residências que querem reduzir a conta de luz a médio prazo",
     ],
+    tabs1: {
+      Title: "SISTEMA ON-GRID",
+      "Como funciona o sistema on-grid?": [
+        "O sistema é composto por painéis fotovoltaicos e inversor, conectado à rede da concessionária. Não usa baterias.",
+        "Durante o dia, a energia gerada abastece a empresa em tempo real.",
+        "Quando a geração é maior que o consumo, o excedente é injetado na rede e vira créditos de energia, pelo sistema de compensação.",
+        "À noite ou em dias de baixa geração, a empresa consome da rede e usa os créditos acumulados para abater a fatura.",
+      ],
+      "Vantagens e limitações": [
+        "Menor custo de instalação e manutenção entre os três modelos, e o de retorno mais rápido.",
+        "Reduz de forma significativa a fatura, mas não zera: continua a cobrança da disponibilidade da rede e de demanda contratada, quando houver.",
+        "Por segurança, o inversor desliga em caso de queda de energia da rede. Sem rede, não há geração.",
+      ],
+      "Indicado para": [
+        "Empresas, comércios, indústrias e residências com fornecimento estável da concessionária.",
+        "Quem quer reduzir a conta de energia com o menor investimento inicial.",
+      ],
+    },
+    tabs2: {
+      Title: "SISTEMA OFF-GRID",
+      "Como funciona o sistema off-grid?": [
+        "O sistema é composto por painéis, controlador de carga, banco de baterias e inversor. Não tem ligação com a rede da concessionária.",
+        "A energia gerada durante o dia abastece as cargas e o excedente é armazenado nas baterias.",
+        "À noite ou em dias nublados, as baterias fornecem a energia para a operação.",
+      ],
+      "Vantagens e limitações": [
+        "Autonomia total, sem depender da concessionária nem pagar tarifa de energia.",
+        "Exige dimensionamento preciso: se o consumo passar do que o sistema gera e armazena, falta energia.",
+        "O custo é maior por causa das baterias, que têm vida útil menor que a dos painéis e precisam ser repostas ao longo do tempo.",
+      ],
+      "Indicado para": [
+        "Propriedades rurais, fazendas, sítios e locais remotos sem acesso à rede elétrica.",
+        "Operações onde levar a rede até o local custa mais do que instalar um sistema próprio.",
+      ],
+    },
+    tabs3: {
+      Title: "SISTEMA HÍBRIDO",
+      "Como funciona o sistema híbrido?": [
+        "O sistema combina painéis, inversor híbrido e baterias, conectado à rede da concessionária.",
+        "A energia solar abastece a empresa em primeiro lugar, o excedente carrega as baterias e, com elas cheias, pode ser injetado na rede.",
+        "Se a rede cair, as baterias assumem automaticamente as cargas prioritárias, mantendo a operação funcionando.",
+        "Também permite usar a energia armazenada nos horários de tarifa mais cara, reduzindo o custo da fatura.",
+      ],
+      "Vantagens e limitações": [
+        "Une economia na fatura e segurança de fornecimento, com a flexibilidade de usar a rede quando necessário.",
+        "Tem custo inicial maior que o on-grid, por causa do inversor híbrido e das baterias.",
+        "As baterias exigem espaço adequado e reposição ao fim da vida útil.",
+      ],
+      "Indicado para": [
+        "Indústrias, hospitais, data centers e comércios que não podem parar por falta de energia.",
+        "Empresas em regiões com quedas frequentes de energia ou com tarifas de ponta elevadas.",
+      ],
+    },
+    videos: [
+      "//www.youtube-nocookie.com/embed/WP8Fxj1SNDQ?si=qAtvcIeIhsLCzob2",
+      "https://www.youtube.com/embed/TQnsCfIvfbw?si=2hsZOCm5p2PtqzP0"
+    ]
   },
   {
     number: "05",
