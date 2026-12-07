@@ -55,21 +55,18 @@ export function Hero() {
             className="max-w-4xl font-display text-6xl font-semibold uppercase leading-[0.95] tracking-tight text-white md:text-8xl">
               EFICIÊNCIA ENERGÉTICA
             </h1>
-
-            
-              
               <p
                 ref={paragraphRef}
-                className="mt-8 max-w-xl text-base leading-relaxed md:text-lg"
+                className="mt-8 max-w-xl text-white leading-relaxed md:text-lg font-semibold"
               >
                 A ELETRO BUILDING ATUA FORTEMENTE NO SETOR DE ENERGIA ELÉTRICA, TRAZENDO SOLUÇÕES TAIS COMO:
               </p>
               <ul 
               ref={listRef}
-              className="max-w-xl list-inside list-disc text-base leading-relaxed md:text-lg">
-                <li className="text-volt">RECUPERAÇÃO DE VALORES EM CONTAS DE ENERGIA ELÉTRICA</li>
-                <li className="text-volt">MIGRAÇÃO PARA O MERCADO LIVRE DE ENERGIA</li>
-                <li className="text-volt">GERAÇÃO DE ENERGIA SOLAR</li>
+              className="max-w-xl list-inside list-disc text-base leading-relaxed md:text-lg text-volt font-semibold">
+                <li>RECUPERAÇÃO DE VALORES EM CONTAS DE ENERGIA ELÉTRICA</li>
+                <li>MIGRAÇÃO PARA O MERCADO LIVRE DE ENERGIA</li>
+                <li>GERAÇÃO DE ENERGIA SOLAR</li>
               </ul>
             
             
@@ -91,7 +88,7 @@ export function Hero() {
       <div className="container-edge">
         <div className="hairline border-t-0 border-x-0 border-b py-6">
           <p className="font-mono text-xs uppercase tracking-[0.1em] text-muted md:text-sm text-center">
-            FAZEMOS UM DIAGNÓSTICO COMPLETO NAS SUAS INSTALAÇÕES, MOSTRANDO O POTENCIAL DE ECONOMIA, E MELHOR, <strong>A CUSTO ZERO</strong>
+            FAZEMOS UM DIAGNÓSTICO COMPLETO NAS SUAS INSTALAÇÕES, MOSTRANDO O POTENCIAL DE ECONOMIA, E MELHOR, <strong className="text-volt">A CUSTO ZERO</strong>
           </p>
         </div>
       </div>
