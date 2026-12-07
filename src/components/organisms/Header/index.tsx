@@ -17,7 +17,7 @@ export function Header() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
 
-  const src = mounted && resolvedTheme === "dark" ? "/images/logo_light.webp" : "/images/logo.webp";
+  const src = mounted && resolvedTheme === "dark" ? "/logo/huge_logo_light.webp" : "/logo/huge_logo.webp";
 
   const { isOpen, toggle, close } = useMobileMenu();
   const panelRef = useRef<HTMLDivElement>(null);
@@ -33,9 +33,9 @@ export function Header() {
             <Image
               src={src}
               alt="Eletro Building"
-              width={40}
-              height={24}
-              className="h-8 w-auto"
+              width={400}
+              height={240}
+              className="h-6 w-auto"
               priority
             />
           </Link>
