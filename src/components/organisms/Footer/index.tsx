@@ -12,7 +12,7 @@ export function Footer() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
 
-  const src = mounted && resolvedTheme === "dark" ? "/images/logo_light.webp" : "/images/logo.webp";
+  const src = mounted && resolvedTheme === "dark" ? "/logo/logo_light.webp" : "/logo/logo.webp";
 
   return (
     <footer className="border-t border-line bg-graphite-900">
