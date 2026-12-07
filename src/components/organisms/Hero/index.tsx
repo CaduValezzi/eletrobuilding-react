@@ -13,7 +13,7 @@ export function Hero() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
 
-  const src = mounted && resolvedTheme === "dark" ? "/images/sunset-electricit.webp" : "/images/electricity.webp";
+  const src = mounted && resolvedTheme === "dark" ? "/images/andrey-metelev-qpAOxji4dAo-unsplash.jpg" : "/images/spencer-demera-2dubeOplsqM-unsplash.jpg";
 
   const eyebrowRef = useRef<HTMLSpanElement>(null);
   const lineRefs = useRef<(HTMLSpanElement | null)[]>([]);
@@ -32,13 +32,13 @@ export function Hero() {
           alt="Torres de transmissão de energia elétrica contra o céu"
           fill
           priority
-          className="object-cover"
+          className={mounted && resolvedTheme === "dark" ? "object-cover scale-x-[-1]" : "object-cover"}
         />
         {/* Dark scrim for text legibility on the left/top of the photo */}
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/10 to-ink/10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-transparent to-ink/10" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
         {/* Fade the photo into the page's white background at the bottom seam */}
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-graphite-950 md:h-40" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent via-transparent to-graphite-950 md:h-40" />
 
         <div className="container-edge relative flex min-h-[640px] flex-col justify-center pb-20 pt-40 md:min-h-[760px] md:pb-28 md:pt-48">
           <div>
