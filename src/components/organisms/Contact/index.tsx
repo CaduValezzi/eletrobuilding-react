@@ -7,7 +7,7 @@ import { FormField } from "@/components/molecules/FormField";
 import { useContactForm } from "./hooks";
 
 const STATUS_MESSAGE: Record<"success" | "error", string> = {
-  success: "Mensagem enviada! Retornamos em até 1 dia útil.",
+  success: "Mensagem enviada! Retornamos em o mais breve possível.",
   error: "Não foi possível enviar agora. Tente novamente ou fale por WhatsApp/e-mail.",
 };
 
@@ -72,10 +72,6 @@ export function Contact() {
               {STATUS_MESSAGE[status]}
             </p>
           )}
-
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-            Respondemos em até 1 dia útil.
-          </p>
         </form>
       </div>
     </section>
