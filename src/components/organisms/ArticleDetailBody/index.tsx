@@ -33,7 +33,17 @@ export function ArticleDetailBody({ article }: ArticleDetailBodyProps) {
 
         <div className="container-edge mt-10 max-w-4xl">
           <div className="relative aspect-[16/8] w-full overflow-hidden">
-            <Image src={article.image} alt={article.imageAlt} fill priority className="object-cover" />
+            {article.video ? (
+              <iframe
+                src={article.video}
+                title={article.title}
+                className="w-full h-full object-cover"
+                allowFullScreen
+                
+              />
+            ) : (
+              <Image src={article.image} alt={article.imageAlt} fill priority className="object-cover" />
+            )}
           </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
 export type AccordionProps = {
   question: string;
-  answer: React.ReactNode;
+  answer: string | string[];
   answersList?: boolean;
+  defaultOpen?: boolean;
 };

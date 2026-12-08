@@ -11,7 +11,7 @@ export function ContatoTemplate() {
         <PageHero
           eyebrow="Contato"
           title="Vamos falar sobre o seu projeto"
-          description="Preencha o formulário abaixo e nossa equipe retorna com uma resposta técnica em até 1 dia útil."
+          description="Preencha o formulário abaixo e nossa equipe retorna com uma resposta técnica o mais breve possível."
         />
         <Contact />
       </main>

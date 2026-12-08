@@ -5,9 +5,11 @@ import { Eyebrow } from "@/components/atoms/Eyebrow";
 import { SectionHeading } from "@/components/atoms/SectionHeading";
 import { FormField } from "@/components/molecules/FormField";
 import { useContactForm } from "./hooks";
+import { WhatsappIcon } from "@/components/icons/WhatsappIcon/whatsappicon";
+
 
 const STATUS_MESSAGE: Record<"success" | "error", string> = {
-  success: "Mensagem enviada! Retornamos em até 1 dia útil.",
+  success: "Mensagem enviada! Retornamos em o mais breve possível.",
   error: "Não foi possível enviar agora. Tente novamente ou fale por WhatsApp/e-mail.",
 };
 
@@ -34,6 +36,7 @@ export function Contact() {
                 {siteConfig.email}
               </a>
               <a href={siteConfig.phoneHref} className="mt-1 block text-lg text-foam hover:text-volt-dim">
+                <WhatsappIcon className="inline-block h-6 w-6 mr-2" />
                 {siteConfig.phone}
               </a>
             </div>
@@ -72,10 +75,6 @@ export function Contact() {
               {STATUS_MESSAGE[status]}
             </p>
           )}
-
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-            Respondemos em até 1 dia útil.
-          </p>
         </form>
       </div>
     </section>

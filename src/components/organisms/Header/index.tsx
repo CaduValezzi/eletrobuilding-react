@@ -35,7 +35,7 @@ export function Header() {
               alt="Eletro Building"
               width={400}
               height={240}
-              className="h-6 w-auto"
+              className="h-8 w-auto"
               priority
             />
           </Link>

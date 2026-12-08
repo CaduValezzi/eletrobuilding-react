@@ -7,6 +7,7 @@ import { Button } from "@/components/atoms/Button";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
+
 export function Footer() {
   const { resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
@@ -27,7 +28,7 @@ export function Footer() {
               className="mb-6 h-11 w-auto"
             />
             <p className="font-mono text-xs uppercase tracking-[0.28em] text-volt-dim">
-              Precisão. Segurança. Disponibilidade.
+              Qualidade. Segurança. Disponibilidade.
             </p>
             <h2 className="mt-4 max-w-xl font-display text-4xl font-semibold uppercase leading-[1.05] tracking-tight text-foam md:text-5xl">
               Fale com a Eletro Building

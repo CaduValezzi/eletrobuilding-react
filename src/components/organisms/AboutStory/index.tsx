@@ -17,7 +17,7 @@ export function AboutStory() {
         <div className="container-edge">
           <div className="relative aspect-[21/9] w-full overflow-hidden">
             <Image
-              src="/images/transformer.webp"
+              src="/images/2202.webp"
               alt="Transformador de alta tensão em subestação de energia"
               fill
               className="object-cover"

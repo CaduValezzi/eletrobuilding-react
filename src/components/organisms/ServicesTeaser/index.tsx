@@ -15,17 +15,11 @@ export function ServicesTeaser() {
               Engenharia entregue com responsabilidade
             </SectionHeading>
           </div>
-          <p className="max-w-sm text-sm leading-relaxed text-muted">
-            Da vistoria à entrega, cada serviço é executado por uma equipe e documentado
-            do início ao fim.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => (
-            <div key={service.slug} className="bg-graphite-950">
-              <ServiceLinkCard {...service} />
-            </div>
+            service.number <= "03" ? <ServiceLinkCard key={service.slug} {...service} /> : null
           ))}
         </div>
 
