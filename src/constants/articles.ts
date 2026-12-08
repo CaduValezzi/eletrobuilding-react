@@ -40,7 +40,7 @@ export const articles: Article[] = [
   },
   {
     slug: "nr-10-seguranca-instalacoes-eletricas",
-    image: "/images/transformer.webp",
+    image: "/images/2202.webp",
     imageAlt: "Transformador de alta tensão em subestação de energia",
     title: "Como funciona a NR-10 e por que ela importa para sua empresa",
     excerpt:
@@ -72,7 +72,7 @@ export const articles: Article[] = [
   },
   {
     slug: "manutencao-preventiva-x-corretiva",
-    image: "/images/transformer.webp",
+    image: "/images/2202.webp",
     imageAlt: "Transformador de alta tensão em subestação de energia",
     title: "Manutenção preventiva x corretiva: qual o impacto no seu orçamento",
     excerpt:
@@ -88,7 +88,7 @@ export const articles: Article[] = [
   },
   {
     slug: "por-onde-comecar-projeto-cftv",
-    image: "/images/eletronic-security.webp",
+    image: "/images/ddb1e6a1-786c-410b-8972-578b36b1f511.webp",
     imageAlt: "Câmeras de CFTV e equipamentos de segurança eletrônica sobre planta baixa",
     title: "Segurança eletrônica: por onde começar um projeto de CFTV",
     excerpt:
@@ -120,7 +120,7 @@ export const articles: Article[] = [
   },
   {
     slug: "cabeamento-estruturado-infraestrutura-rede",
-    image: "/images/eletronic-security.webp",
+    image: "/images/ddb1e6a1-786c-410b-8972-578b36b1f511.webp",
     imageAlt: "Cabeamento de rede e equipamentos sobre planta baixa de projeto",
     title: "Cabeamento estruturado: organizando a infraestrutura de rede da sua empresa",
     excerpt:
