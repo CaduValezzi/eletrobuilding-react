@@ -5,11 +5,39 @@ export type Article = {
   category: string;
   date: string
   content: string[];
+  video?: string;
   image: string;
   imageAlt: string;
 };
 
 export const articles: Article[] = [
+  {
+    slug: "transformando-energia-solar-em-sucesso-financeiro",
+    video: "https://www.youtube.com/embed/CDCIa-uGbrM",
+    image: "/images/business_hour.webp",
+    imageAlt: "Painéis solares instalados em cobertura, com skyline urbano ao fundo",
+    title: "Transformando energia solar em sucesso financeiro",
+    excerpt:
+      " No programa de negócios Networking Estratégico da TV Mais, sempre trazemos convidados de sucesso no mercado para compartilhar suas trajetórias e ideias inovadoras.",
+    category: "Entrevista",
+    date: "2026-12-08",
+    content: [
+      "Alex Valezzi iniciou sua carreira no ramo plástico, e fez um curso de eletricista de manutenção no SENAI. Após trabalhar em uma empresa multinacional por 35 anos, ocupando os cargos de Supervisor e Engenheiro de Manutenção Especialista, Alex decidiu se aposentar e abrir sua própria empresa, a Eletro Building. Sua empresa se especializou em energia solar, oferecendo serviços de engenharia elétrica e se tornando uma referência no mercado. Além disso, Alex é autorizado pela Intelbras, uma empresa renomada, e tem parcerias com diversas outras empresas do setor. Com mais de 25 anos de garantia, o retorno do investimento em energia solar geralmente ocorre em apenas 5 anos.",
+      "A história de Alex mostra a importância de ser um intraempreendedor, ou seja, alguém que busca constantemente se desenvolver e trazer inovação para o ambiente de trabalho. Ele também destaca a importância de ter uma equipe de confiança e de estar sempre atento às oportunidades do mercado. Alex enfatiza que a persistência, resiliência e aprendizado constante são essenciais para o sucesso como empreendedor.",
+      "Alex ressalta que a educação é fundamental para o sucesso de um empreendedor. Ele recomenda aproveitar os cursos gratuitos oferecidos pelo Sebrae, que abordam diversos aspectos do empreendedorismo. Além disso, Alex destaca a importância de cursos especializados para conhecimentos avançados específicos, como o de precificação de produtos.",
+      "A energia solar tem se tornado cada vez mais popular e é uma excelente oportunidade de negócio. Alex destaca que ainda há muito mercado para ser explorado, principalmente no Brasil. Com o avanço das tecnologias e a conscientização sobre a importância da energia limpa, o cliente está mais interessado em investir em energia solar.",
+      `Um ponto importante a ser destacado é que a energia solar não é mais um luxo para quem tem muito dinheiro.
+      Atualmente, é possível financiar a instalação dos painéis solares e o retorno do investimento ocorre em aproximadamente 5 anos.
+      As empresas também podem se beneficiar da energia solar, reduzindo os custos com energia elétrica.`,
+      ` Alex enfatiza a importância da segurança e qualidade na instalação de sistemas de energia solar.
+      Ele possui parceria com a Intelbras, uma empresa com mais de 45 anos de experiência no mercado nacional.
+      Além disso, a Eletro Building garante o funcionamento dos sistemas de energia solar por 25 anos e oferece manutenção  especializada.`,
+      `O Engenheiro Alex Valezzi é um exemplo de empreendedor que exerceu a oportunidade de negócio na energia solar e construiu uma empresa de sucesso.
+      Sua trajetória mostra a importância do aprendizado contínuo, do intraempreendedorismo e do investimento em energia limpa.
+      A Eletro Building está de portas abertas para quem quiser saber mais sobre energia solar e como ela pode trazer benefícios  financeiros.&nbsp;
+      Entre em contato com a Eletro Building para solicitar um orçamento sem compromisso e descubra como você pode transformar a  energia solar em sucesso financeiro!`
+    ],
+  },
   {
     slug: "nr-10-seguranca-instalacoes-eletricas",
     image: "/images/transformer.webp",

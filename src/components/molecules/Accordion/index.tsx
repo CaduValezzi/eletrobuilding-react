@@ -4,8 +4,13 @@ import { useState } from "react";
 import type { AccordionProps } from "./Accordion.types";
 import { ChecklistItem } from "../ChecklistItem";
 
-export function Accordion({ question, answer, answersList }: AccordionProps) {
-  const [open, setOpen] = useState(false);
+export function Accordion({
+  question,
+  answer,
+  answersList,
+  defaultOpen = false,
+}: AccordionProps) {
+  const [open, setOpen] = useState(defaultOpen);
 
   return (
     <div className="border-b border-line">
@@ -18,6 +23,7 @@ export function Accordion({ question, answer, answersList }: AccordionProps) {
         <span className="font-display text-lg font-semibold uppercase tracking-tight text-foam md:text-xl">
           {question}
         </span>
+
         <span
           className={`shrink-0 font-mono text-xl text-volt-dim transition-transform duration-300 ${
             open ? "rotate-45" : "rotate-0"
@@ -27,9 +33,12 @@ export function Accordion({ question, answer, answersList }: AccordionProps) {
           +
         </span>
       </button>
+
       <div
         className={`grid transition-all duration-300 ease-out ${
-          open ? "grid-rows-[1fr] pb-6 opacity-100" : "grid-rows-[0fr] opacity-0"
+          open
+            ? "grid-rows-[1fr] pb-6 opacity-100"
+            : "grid-rows-[0fr] opacity-0"
         }`}
       >
         <div className="min-h-0 overflow-hidden">

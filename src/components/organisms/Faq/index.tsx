@@ -20,8 +20,8 @@ export function Faq() {
         </div>
 
         <div className="border-t border-line">
-          {faq.map((item) => (
-            <Accordion key={item.question} question={item.question} answer={item.answer} />
+          {faq.map((item, index) => (
+            <Accordion key={item.question} question={item.question} answer={item.answer} defaultOpen={index === 0} />
           ))}
         </div>
       </div>

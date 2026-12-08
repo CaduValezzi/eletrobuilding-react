@@ -5,6 +5,8 @@ import { Eyebrow } from "@/components/atoms/Eyebrow";
 import { SectionHeading } from "@/components/atoms/SectionHeading";
 import { FormField } from "@/components/molecules/FormField";
 import { useContactForm } from "./hooks";
+import { WhatsappIcon } from "@/components/icons/WhatsappIcon/whatsappicon";
+
 
 const STATUS_MESSAGE: Record<"success" | "error", string> = {
   success: "Mensagem enviada! Retornamos em o mais breve possível.",
@@ -34,6 +36,7 @@ export function Contact() {
                 {siteConfig.email}
               </a>
               <a href={siteConfig.phoneHref} className="mt-1 block text-lg text-foam hover:text-volt-dim">
+                <WhatsappIcon className="inline-block h-6 w-6 mr-2" />
                 {siteConfig.phone}
               </a>
             </div>

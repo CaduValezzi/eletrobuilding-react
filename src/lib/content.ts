@@ -591,7 +591,7 @@ export const services: Service[] = [
 
    number: "06",
 
-   slug: "Contrato de Manutenção",
+   slug: "contrato-de-manutencao",
 
    image: "/images/2202.webp",
 
@@ -944,7 +944,7 @@ export const director = {
 
   "Tem grande conhecimento em sistemas elétricos, telecomunicações e automação, com mais de 40 anos de experiência na área, sendo que aproximadamente 35 anos foram trabalhados em empresa multinacional do setor automobilístico, e os demais anos em empresas do setor plástico.",
 
-  "GreenBelt em Seis Sigma, implementou melhoria contínua, Kaizen/PMC e gerenciamento em segurança do trabalho, e muitos processos produtivos e administrativos, trazendo excelentes resultados. Também já prestou serviços em empresas de vários outros setores e ministrou cursos técnicos em eletricidade, SAP e normativos como NR10, inclusive no SENAI.",
+  "GreenBelt em Seis Sigma, implementou melhoria contínua, Kaizen/PMC e gerenciamento em segurança do trabalho, em muitos processos produtivos e administrativos, trazendo excelentes resultados. Também já prestou serviços em empresas de vários outros setores e ministrou cursos técnicos em eletricidade, SAP e normativos como NR10, inclusive no SENAI.",
   //  "À frente da direção da Eletro Building está um engenheiro eletricista responsável por todos os projetos executados pela empresa, com registro ativo junto ao CREA.",
 
   //  "Sua atuação acompanha o projeto do início ao fim: da vistoria inicial e do dimensionamento de cargas até a emissão do laudo final e da ART de cada obra entregue.",
