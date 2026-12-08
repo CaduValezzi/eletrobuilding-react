@@ -7,17 +7,13 @@ export function Process() {
   return (
     <section id="processo" className="section-pad bg-graphite-950">
       <div className="container-edge">
-        <div className="mb-16 grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1fr]">
+        <div className="mb-14 max-w-2xl">
           <div>
             <Eyebrow className="mb-5 block">Como Trabalhamos</Eyebrow>
             <SectionHeading>
-              Do diagnóstico à energização, sem etapa pulada
+              Diagnóstico, orçamento, execução, entrega e manutenção
             </SectionHeading>
           </div>
-          <p className="self-end text-sm leading-relaxed text-muted lg:text-base">
-            Cada etapa é formalizada antes de avançar para a próxima — escopo definido, projeto
-            aprovado, execução documentada.
-          </p>
         </div>
 
         <div className="max-w-2xl">

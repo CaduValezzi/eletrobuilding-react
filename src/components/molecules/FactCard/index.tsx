@@ -4,7 +4,7 @@ import type { FactCardProps } from "./FactCard.types";
 export function FactCard({ label, title, body }: FactCardProps) {
   return (
     <div className="hairline border-l-2 border-l-volt bg-graphite-900/60 p-6">
-      <Eyebrow className="mb-3 block">{label}</Eyebrow>
+      <Eyebrow className="block">{label}</Eyebrow>
       <h3 className="mb-2 font-display text-xl font-semibold uppercase tracking-tight text-foam">
         {title}
       </h3>

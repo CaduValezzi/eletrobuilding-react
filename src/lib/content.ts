@@ -100,7 +100,7 @@ export const aboutTeaser = {
 
    value: "360°",
 
-   label: "Atendimento personalizado",
+   label: "Atendimento personalizado para cada tipo de negócio",
 
    description: "Atendimento personalizado de acordo com o segmento procurando sempre viabilizar seu negócio da melhor forma.",
 
@@ -200,7 +200,7 @@ export const services: Service[] = [
 
      "Identificação de erros de cobrança e infrações das concessionárias",
 
-     "Recuperação administrativa de valores, com devolução em dobro (Resolução ANEEL)",
+     "Recuperação administrativa de valores (Resolução ANEEL)",
 
      "Estudo de viabilidade para migração ao Mercado Livre de Energia",
 
@@ -667,7 +667,7 @@ export const process = [
 
    description:
 
-     "Vistoria técnica no local, levantamento de cargas e identificação de riscos e não conformidades existentes.",
+     "Analísamos suas instalações, contas de energia e apresentamos potenciais de otimização. ",
 
  },
 
@@ -675,11 +675,11 @@ export const process = [
 
    step: "02",
 
-   title: "Projeto \& Orçamento",
+   title: "Orçamento",
 
    description:
 
-     "Elaboração do projeto elétrico, memorial descritivo e orçamento detalhado, aprovados antes de qualquer execução.",
+     "Proposta dedicada a cada nessecidade, sem custos e compromissos.",
 
  },
 
@@ -691,7 +691,7 @@ export const process = [
 
    description:
 
-     "Instalação em campo por equipe própria, com controle de qualidade e registro fotográfico em cada etapa do serviço.",
+     "Somente após a aprovação da proposta, executaremos conforme planejado com o cliente.",
 
  },
 
@@ -699,11 +699,22 @@ export const process = [
 
    step: "04",
 
-   title: "Entrega \& Manutenção",
+   title: "Entrega",
 
    description:
 
-     "Testes finais, emissão de laudos e ART, e definição de um plano de manutenção para manter a instalação segura.",
+     "Nossa entrega é realizada somente quando certificamos que toda a proposta foi cumprida.",
+
+ },
+ {
+
+   step: "05",
+
+   title: "Manutenção",
+
+   description:
+
+     "Para o pleno funcionamento e segurança das instalações, sempre propomos um contrato de manutenção, o qual será elaborado com planos de manutenção preventiva e atendimento emergencial.",
 
  },
 

@@ -27,16 +27,13 @@ export function AboutTeaser() {
             </div>
           </div>
 
-          <div className="flex items-center justify-center border border-line bg-graphite-900/50 p-10">
-            <div className="text-center">
+          <div className="flex items-end justify-center border-l-2 border-l-volt bg-graphite-900/50 p-10 bg-[url('/images/1114.jpeg')] bg-cover bg-center">
+            <div className="hairline w-full bg-graphite-900/90 p-6 text-center">
               <p className="font-display text-7xl font-semibold text-volt-dim md:text-8xl">
                 {aboutTeaser.metric.value}
               </p>
-              <p className="mt-4 font-mono text-xs uppercase tracking-[0.24em] text-foam">
+              <p className="mt-4 font-mono text-xs uppercase tracking-[0.24em] text-foam w-[80%] mx-auto">
                 {aboutTeaser.metric.label}
-              </p>
-              <p className="mx-auto mt-3 max-w-xs text-sm leading-relaxed text-muted">
-                {aboutTeaser.metric.description}
               </p>
             </div>
           </div>
