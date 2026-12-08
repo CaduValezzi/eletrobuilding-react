@@ -1,6 +1,14 @@
+
 import { NextRequest, NextResponse } from "next/server";
 
 export function middleware(request: NextRequest) {
+  const maintenanceMode = process.env.MAINTENANCE_MODE === "true";
+
+  // Se a manutenção estiver desativada, libera o acesso
+  if (!maintenanceMode) {
+    return NextResponse.next();
+  }
+
   const { pathname } = request.nextUrl;
 
   // Permite acessar a página de manutenção
@@ -8,7 +16,6 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // Redireciona qualquer outra rota
   return NextResponse.redirect(
     new URL("/manutencao", request.url),
     307
