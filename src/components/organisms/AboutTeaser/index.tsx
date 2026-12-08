@@ -21,8 +21,12 @@ export function AboutTeaser() {
             </div>
 
             <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
-              {aboutTeaser.facts.map((fact) => (
-                <FactCard key={fact.title} {...fact} />
+              {aboutTeaser.facts.map((fact, index) => (
+                <FactCard
+                  key={fact.title}
+                  {...fact}
+                  hasImage={index === 2}
+                />
               ))}
             </div>
           </div>

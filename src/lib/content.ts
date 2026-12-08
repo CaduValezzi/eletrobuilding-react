@@ -92,6 +92,10 @@ export const aboutTeaser = {
 
      body: "Fornecimento e Instalação de toda linha disponivel com garantia de fábrica.",
 
+     src: "/images/Logo_Intelbras.png"
+
+    
+
    },
 
  ],
