@@ -1,3 +1,3 @@
 export type LinkButtonProps = {
-  className?: string;
+  className?: "whatsapp" | "instagram";
 };
