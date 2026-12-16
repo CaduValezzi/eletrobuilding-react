@@ -52,8 +52,8 @@ const config: Config = {
       },
       },
       fontFamily: {
-        display: ["Manrope", "sans-serif"],
-        body: ["IBM Plex Sans", "sans-serif"],
+        display: ["IBM Plex Sans Condensed", "sans-serif"],
+        body: ["Inter", "sans-serif"],
         mono: ["IBM Plex Mono", "monospace"],
         custom: ["var(--font-custom)", "sans-serif"],
       },
