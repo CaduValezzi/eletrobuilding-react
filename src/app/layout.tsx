@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ThemeProvider } from "@/components/providers/ThemeProvider";
+import { ThemeProvider } from "@/providers/ThemeProvider";
 import localFont from "next/font/local";
 
 import "@fontsource/barlow-condensed/500.css";
@@ -14,6 +14,7 @@ import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 
 import "./globals.css";
+
 
 export const metadata: Metadata = {
   title: "Eletro Building | Engenharia Elétrica, Segurança e Energia Solar",
