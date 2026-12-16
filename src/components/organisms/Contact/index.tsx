@@ -5,7 +5,7 @@ import { Eyebrow } from "@/components/atoms/Eyebrow";
 import { SectionHeading } from "@/components/atoms/SectionHeading";
 import { FormField } from "@/components/molecules/FormField";
 import { useContactForm } from "./hooks";
-import { WhatsappIcon } from "@/components/icons/WhatsappIcon/whatsappicon";
+import { WhatsappIcon } from "@/components/icons/WhatsappIcon";
 
 
 const STATUS_MESSAGE: Record<"success" | "error", string> = {

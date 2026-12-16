@@ -11,6 +11,7 @@ import { MenuToggle } from "@/components/atoms/MenuToggle";
 import { useMobileMenu } from "./Header.hooks";
 import { useMobileMenuTimeline } from "./Header.animations";
 import { useTheme } from "next-themes";
+import { LinkButton } from "@/components/atoms/LinkButton";
 
 export function Header() {
   const { resolvedTheme } = useTheme();
@@ -47,14 +48,14 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <ThemeToggle />
-
+           <LinkButton className="whatsapp" />
+           <LinkButton className="instagram" />
             <div className="hidden lg:block">
               <Button href="/contato" className="!py-2.5">
                 Solicitar orçamento
               </Button>
             </div>
-
+            <ThemeToggle />
             <MenuToggle open={isOpen} onClick={toggle} className="lg:hidden" />
           </div>
         </div>
