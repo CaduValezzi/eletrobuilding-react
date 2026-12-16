@@ -30,11 +30,32 @@ const config: Config = {
           DEFAULT: "#C8672B",
           dim: "#6E3A19",
         },
+       social: {
+        whatsapp: {
+          DEFAULT: "#25D366",
+        },
+        instagram: {
+          DEFAULT: "#E4405F",
+        },
+        facebook: {
+          DEFAULT: "#1877F2",
+        },
+        linkedin: {
+          DEFAULT: "#0A66C2",
+        },
+        youtube: {
+          DEFAULT: "#FF0000",
+        },
+        x: {
+          DEFAULT: "#000000",
+        },     
+      },
       },
       fontFamily: {
-        display: ["var(--font-display)", "sans-serif"],
-        body: ["var(--font-body)", "sans-serif"],
-        mono: ["var(--font-mono)", "monospace"],
+        display: ["IBM Plex Sans Condensed", "sans-serif"],
+        body: ["Inter", "sans-serif"],
+        mono: ["IBM Plex Mono", "monospace"],
+        custom: ["var(--font-custom)", "sans-serif"],
       },
       backgroundImage: {
         "grid-fade":
