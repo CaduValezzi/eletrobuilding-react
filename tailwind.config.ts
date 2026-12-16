@@ -32,9 +32,10 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["var(--font-display)", "sans-serif"],
-        body: ["var(--font-body)", "sans-serif"],
-        mono: ["var(--font-mono)", "monospace"],
+        display: ["Barlow Condensed", "sans-serif"],
+        body: ["Inter", "sans-serif"],
+        mono: ["IBM Plex Mono", "monospace"],
+        custom: ["var(--font-custom)", "sans-serif"],
       },
       backgroundImage: {
         "grid-fade":
