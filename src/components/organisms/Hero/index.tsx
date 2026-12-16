@@ -52,7 +52,7 @@ export function Hero() {
 
             <h1 
             ref={titleRef}
-            className="max-w-4xl font-display text-6xl font-semibold uppercase leading-[0.95] tracking-tight text-white md:text-8xl">
+            className="max-w-4xl font-display text-6xl font-bold uppercase leading-[0.95] tracking-tight text-white md:text-8xl">
               EFICIÊNCIA ENERGÉTICA
             </h1>
               <p
